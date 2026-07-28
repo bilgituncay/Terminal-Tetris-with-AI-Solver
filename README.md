@@ -48,10 +48,6 @@ For every possible placement of the current piece — every rotation × every co
 
 Pure Python standard library — `curses`, `argparse`, `pickle`, `random`, `math`. On Windows, install `windows-curses` first.
 
-## Known issue
-
-There's a bug in `TetrisGame.spawn()`: `self.next_piece = self._draw_piece` is missing its call parentheses, so after the first piece, `next_piece` gets set to a bound method instead of an actual `Piece`. Worth fixing — should be `self._draw_piece()`.
-
 ## Why I built this
 
 I wanted a self-contained example of the classic heuristic-Tetris-AI approach (the same style of hand-crafted board evaluation used in well-known Tetris bots) paired with a genetic algorithm actually discovering good weights instead of hand-tuning them — and doing the whole thing, game engine included, in one dependency-free file.
