@@ -259,7 +259,7 @@ class TetrisGame:
     
     def spawn(self):
         self.current_piece = self.next_piece
-        self.next_piece = self._draw_piece
+        self.next_piece = self._draw_piece()
         self.current_r = 0
         self.current_c = (self.board.cols - len(self.current_piece.shape[0])) // 2
         if not self._valid_position(self.current_piece, self.current_r, self.current_c):
